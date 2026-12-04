@@ -1,5 +1,7 @@
 ## Bing Wallpaper
 
+2026-12-05 | [Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg)
+
 2026-12-04 | [Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg)
 
 2026-12-03 | [The historic city of Valletta, Malta (© RudyBalasko/Getty Images)](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg)
