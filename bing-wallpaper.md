@@ -1,5 +1,7 @@
 ## Bing Wallpaper
 
+2026-12-09 | [Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg)
+
 2026-12-07 | [Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg)
 
 2026-12-06 | [Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg)
