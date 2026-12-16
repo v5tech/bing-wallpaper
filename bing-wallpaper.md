@@ -1,5 +1,7 @@
 ## Bing Wallpaper
 
+2026-12-17 | [Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)](https://cn.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg)
+
 2026-12-16 | [Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)](https://cn.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg)
 
 2026-12-14 | [Icelandic horses at sunset (© Jude Limage/Getty Images)](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg)
