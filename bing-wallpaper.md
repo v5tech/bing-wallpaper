@@ -1,5 +1,7 @@
 ## Bing Wallpaper
 
+2026-12-21 | [Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg)
+
 2026-12-20 | [Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg)
 
 2026-12-19 | [Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg)
